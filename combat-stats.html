@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Manage Combat Stats</title>
-  <script type="module" crossorigin src="./assets/combatStats-CnKb_CG6.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/constants-C4jjuKwg.js">
-  <link rel="modulepreload" crossorigin href="./assets/combat-stats-Jckt1NGk.js">
-  <link rel="modulepreload" crossorigin href="./assets/combat-runtime-PdMTmkNs.js">
+  <script type="module" crossorigin src="./assets/combatStats-DK_KX2cV.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/constants-BdP3CXME.js">
+  <link rel="modulepreload" crossorigin href="./assets/combat-stats-BNYkUnky.js">
+  <link rel="modulepreload" crossorigin href="./assets/combat-runtime-CDde_dUU.js">
   <link rel="stylesheet" crossorigin href="./assets/combatStats-sOVUwdln.css">
 </head>
 <body>
@@ -29,7 +29,7 @@
         <div class="hp-values">
           <label class="field-group" for="hp-current"><span>Current</span><input id="hp-current" type="number" min="0" step="any" placeholder="Current" aria-label="Current HP"></label>
           <span class="hp-divider" aria-hidden="true"></span>
-          <label class="field-group" for="hp-maximum"><span>Max</span><input id="hp-maximum" type="number" min="0.01" step="any" placeholder="Max" aria-label="Maximum HP"></label>
+          <label class="field-group" for="hp-maximum"><span>Max</span><input id="hp-maximum" type="number" step="any" placeholder="Max" aria-label="Maximum HP"></label>
         </div>
       </div>
       <label class="stat thp" for="hp-temporary">
@@ -45,7 +45,7 @@
     <section class="utility-row" aria-label="Height and damage or healing">
       <label class="stat height" for="height">
         <span class="card-heading"><span class="card-icon" aria-hidden="true">↕</span><span class="stat-label">Height</span></span>
-        <span class="unit-input"><input id="height" type="number" min="0.01" step="any" placeholder="—"><span>ft</span></span>
+        <span class="unit-input"><input id="height" type="number" step="any" placeholder="—"><span>ft</span></span>
       </label>
       <div class="adjustment">
         <label class="adjustment-title" for="hp-adjustment"><span class="card-icon" aria-hidden="true">⚔</span>Damage / Heal</label>
@@ -66,6 +66,8 @@
       <summary><span class="settings-icon" aria-hidden="true">⚙</span><span>Settings</span><span class="chevron" aria-hidden="true">⌄</span></summary>
       <div class="settings-options">
         <label class="visibility"><input id="show-hp-bar" type="checkbox" checked aria-label="Show HP bar to players"><span>Show HP Bar</span></label>
+        <label class="visibility"><input id="hp-numbers" type="checkbox" checked><span>Show HP Numbers</span></label>
+        <label class="visibility">HP Segments <select id="hp-segments"></select></label>
         <label class="visibility"><input id="allow-player-edit" type="checkbox" checked aria-label="Allow players to edit HP, THP, AC and height"><span>Allow Player Editing</span><span class="info" title="Allow players to edit combat stats">ⓘ</span></label>
       </div>
     </details>
