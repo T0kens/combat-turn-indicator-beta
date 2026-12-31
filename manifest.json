@@ -1,0 +1,13 @@
+{
+  "name": "Combat Turn Indicator Beta",
+  "version": "0.9.54-beta.1",
+  "manifest_version": 1,
+  "background_url": "https://t0kens.github.io/combat-turn-indicator-beta/index.html?v=0.9.54-beta.1",
+  "action": {
+    "title": "Initiative Tracker Beta",
+    "icon": "https://t0kens.github.io/combat-turn-indicator-beta/icons/your-turn.svg",
+    "popover": "https://t0kens.github.io/combat-turn-indicator-beta/initiative.html?v=0.9.54-beta.1",
+    "width": 340,
+    "height": 150
+  }
+}
