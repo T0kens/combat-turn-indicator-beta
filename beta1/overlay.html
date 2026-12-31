@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Combat Turn Indicator</title>
+  <script type="module" crossorigin src="./assets/overlay-Bqm38Crx.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/constants-C4jjuKwg.js">
+  <link rel="modulepreload" crossorigin href="./assets/token-name-D_epeW-E.js">
+  <link rel="modulepreload" crossorigin href="./assets/combat-stats-Jckt1NGk.js">
+  <link rel="stylesheet" crossorigin href="./assets/overlay-OgMOTRnN.css">
+</head>
+<body>
+ <main id="turn-overlay" class="turn-overlay is-hidden" aria-live="polite">
+  <img id="character-image" class="character-image is-hidden" alt="Focus character">
+  <section class="turn-copy">
+   <div class="turn-heading">
+    <div id="character-name" class="character-name">Character</div>
+    <button id="end-turn" type="button">END TURN →</button>
+   </div>
+   <div id="combat-badges" class="combat-badges is-hidden"></div>
+   <div id="combat-hp" class="combat-hp is-hidden">
+    <div id="hp-value" class="hp-value"></div>
+    <div class="hp-track"><div id="hp-fill" class="hp-fill"></div></div>
+   </div>
+   <div id="death-row" class="death-row is-hidden"></div>
+  </section>
+  <div id="turn-conditions" class="turn-conditions is-hidden"></div>
+ </main>
+ <button id="collapse-turn" type="button" aria-expanded="true" title="Collapse turn card">⌃ TURN</button>
+</body>
+</html>
