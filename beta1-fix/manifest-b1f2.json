@@ -2,11 +2,11 @@
   "name": "Combat Turn Indicator Beta 1 Fix",
   "version": "0.9.54-b1f2",
   "manifest_version": 1,
-  "background_url": "https://t0kens.github.io/combat-turn-indicator-beta/beta1-fix/index.html?v=0.9.54-b1f2&rev=statsize1",
+  "background_url": "https://t0kens.github.io/combat-turn-indicator-beta/beta1-fix/index.html?v=0.9.54-b1f2&rev=hpdouble1",
   "action": {
     "title": "Initiative Tracker Beta",
     "icon": "https://t0kens.github.io/combat-turn-indicator-beta/beta1-fix/icons/your-turn.svg",
-    "popover": "https://t0kens.github.io/combat-turn-indicator-beta/beta1-fix/initiative.html?v=0.9.54-b1f2&rev=statsize1",
+    "popover": "https://t0kens.github.io/combat-turn-indicator-beta/beta1-fix/initiative.html?v=0.9.54-b1f2&rev=hpdouble1",
     "width": 340,
     "height": 150
   }
